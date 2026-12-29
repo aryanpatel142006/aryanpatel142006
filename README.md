@@ -61,9 +61,14 @@ Estimates how deep a flooded street is from a single photo, using a water model 
 - [swarm-control](https://github.com/aryanpatel142006/swarm-control): runs a team of coding agents across several laptops from one Notion board
 - [VoxIQ](https://github.com/aryanpatel142006/CBSE-SCIENCE-EXHIBITION): an adaptive, accessible quiz you can answer by gesture or voice. National Award winner
 - [BitFlow](https://github.com/aryanpatel142006/BitFlow): flip four bits and see how a CPU reads, adds and displays them
-- [Time Travel](https://github.com/aryanpatel142006/Time-Travel): a WebGPU tunnel that takes you to any year
 
 <sub>JalDepth image: annotated from "Bombay flooded street" on <a href="https://commons.wikimedia.org/wiki/File:Bombay_flooded_street.jpg">Wikimedia Commons</a>, CC BY 2.0.</sub>
+
+# 😎 Cool Stuff:
+### [Time Travel](https://github.com/aryanpatel142006/Time-Travel)
+Type a year and fall through a neon tunnel rendered live on your GPU. [**Launch it**](https://time-travel-zeta.vercel.app) (Chrome or Edge)
+
+<a href="https://time-travel-zeta.vercel.app"><img src="https://raw.githubusercontent.com/aryanpatel142006/Time-Travel/main/docs/images/preview.gif" width="70%" alt="Time Travel: a jump through the neon tunnel to 1985"></a>
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=aryanpatel142006&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
