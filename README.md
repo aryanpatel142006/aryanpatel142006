@@ -1,31 +1,29 @@
-<div align="center">
+[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)]() 
 
-# Hi, I'm Aryan
+# 💫 About Me:
+🔭 I’m currently working on polishing my Advanced Python Skills 🐍<br>👯 I’m looking to collaborate on anything interesting, Just bring it on !<br>🤝 I’m looking to connect with my community 🔗<br>🌱 I’m currently learning Advanced DSA & Django.<br>💬 Ask me about anything, I'd love to help in any way I can :)<br>⚡ EXPERIENCE is the name everyone gives to their MISTAKES & In order TO BE IRREPLACEABLE, one must ALWAYS BE DIFFERENT.
 
-<h3>I build data pipelines, ML tools and interfaces that make technology more human.</h3>
+## 🌐 Socials:
 
-<p>CS and Data Science at Rutgers University Honors College, class of 2028.<br>
-Looking for a <b>summer 2027 internship</b> in data engineering, ML or software.</p>
+### 🖥️Personal Website: <br>
+🌍 https://aryan.is-a.dev/ 
+<br>
+🌍 https://aryanpatel.dino.icu  
+<br>
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aryanpatel142006) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aryanpatel142006) 
 
-<p>
-<a href="https://aryan.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge" alt="Portfolio" height="32"></a>
-&nbsp;
-<a href="https://aryan.is-a.dev/resume.pdf"><img src="https://img.shields.io/badge/Resume-57606a?style=for-the-badge" alt="Resume" height="32"></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/aryanpatel142006/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" height="32"></a>
-</p>
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
 
-</div>
+# 🧰 Toolkit:
+| | |
+|---|---|
+| **Languages** | Python, SQL, TypeScript, JavaScript, Java, C, R |
+| **Data and ML** | pandas, NumPy, scikit-learn, PyTorch, LightGBM, XGBoost, OpenCV, Streamlit |
+| **Web** | React, Next.js, FastAPI, Django, Tailwind CSS |
+| **Data stores and cloud** | PostgreSQL, MySQL, Supabase, AWS, Docker, Vercel |
 
-## Now
-
-- **Data Engineer, New Brunswick Parking Authority.** Python ETL pipelines and a relational database that replaced
-  spreadsheet-based revenue tracking.
-- **AI/ML Fellow, Break Through Tech at Cornell Tech.** Built credit-risk models for American Express that give applicants
-  with thin credit files a fair second look. [Project](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending) · [Demo](https://amex-1a.streamlit.app/)
-
-## Selected work
-
+# 🚀 Selected Work:
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -65,18 +63,20 @@ Estimates how deep a flooded street is from a single photo, using a water model 
 - [BitFlow](https://github.com/aryanpatel142006/BitFlow): flip four bits and see how a CPU reads, adds and displays them
 - [Time Travel](https://github.com/aryanpatel142006/Time-Travel): a WebGPU tunnel that takes you to any year
 
-## Toolkit
-
-| | |
-|---|---|
-| **Languages** | Python, SQL, TypeScript, JavaScript, Java, C, R |
-| **Data and ML** | pandas, NumPy, scikit-learn, PyTorch, LightGBM, XGBoost, OpenCV, Streamlit |
-| **Web** | React, Next.js, FastAPI, Django, Tailwind CSS |
-| **Data stores and cloud** | PostgreSQL, MySQL, Supabase, AWS, Docker, Vercel |
-
-<div align="center">
-<br>
-<i>"Experience is the name everyone gives to their mistakes."</i> Oscar Wilde
-
 <sub>JalDepth image: annotated from "Bombay flooded street" on <a href="https://commons.wikimedia.org/wiki/File:Bombay_flooded_street.jpg">Wikimedia Commons</a>, CC BY 2.0.</sub>
-</div>
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=aryanpatel142006&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=aryanpatel142006&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanpatel142006&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=aryanpatel142006&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://visitcount.itsvg.in/api?id=aryanpatel142006&icon=0&color=2)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
