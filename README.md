@@ -17,10 +17,15 @@
 
 # 🌐 Socials:
 
-🌍 **Website:** [aryan.is-a.dev](https://aryan.is-a.dev/) &nbsp;·&nbsp; [aryanpatel.dino.icu](https://aryanpatel.dino.icu)
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/aryanpatel142006)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aryanpatel142006)
+<a href="https://aryan.is-a.dev/"><img src="images/website.svg" width="46%" alt="See my portfolio: aryan.is-a.dev"></a>
+&nbsp;
+<a href="https://linkedin.com/in/aryanpatel142006"><img src="images/linkedin.svg" width="46%" alt="Let's connect on LinkedIn: in/aryanpatel142006"></a>
+
+<sub>🌍 Also at <a href="https://aryanpatel.dino.icu">aryanpatel.dino.icu</a></sub>
+
+</div>
 
 # 💻 Tech Stack:
 
