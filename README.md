@@ -1,87 +1,74 @@
-[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)]() 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="100%" alt="Matrix rain">
+
+</div>
 
 # 💫 About Me:
-🔭 I’m currently working on polishing my Advanced Python Skills 🐍<br>👯 I’m looking to collaborate on anything interesting, Just bring it on !<br>🤝 I’m looking to connect with my community 🔗<br>🌱 I’m currently learning Advanced DSA & Django.<br>💬 Ask me about anything, I'd love to help in any way I can :)<br>⚡ EXPERIENCE is the name everyone gives to their MISTAKES & In order TO BE IRREPLACEABLE, one must ALWAYS BE DIFFERENT.
 
-## 🌐 Socials:
+- 🎓 I'm studying **CS and Data Science at Rutgers University**
+- 🔭 I'm currently polishing my advanced Python skills 🐍
+- 🌱 I'm currently learning advanced DSA and Django
+- 👯 I'm looking to collaborate on anything interesting, just bring it on!
+- 🤝 I'm looking to connect with my community 🔗
+- 💬 Ask me about anything, I'd love to help in any way I can :)
 
-### 🖥️Personal Website: <br>
-🌍 https://aryan.is-a.dev/ 
-<br>
-🌍 https://aryanpatel.dino.icu  
-<br>
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aryanpatel142006) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aryanpatel142006) 
+> ⚡ **Experience** is the name everyone gives to their **mistakes**, and in order **to be irreplaceable**, one must **always be different**.
+
+# 🌐 Socials:
+
+🌍 **Website:** [aryan.is-a.dev](https://aryan.is-a.dev/) &nbsp;·&nbsp; [aryanpatel.dino.icu](https://aryanpatel.dino.icu)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/aryanpatel142006)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aryanpatel142006)
 
 # 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
 
-# 🧰 Toolkit:
-| | |
-|---|---|
-| **Languages** | Python, SQL, TypeScript, JavaScript, Java, C, R |
-| **Data and ML** | pandas, NumPy, scikit-learn, PyTorch, LightGBM, XGBoost, OpenCV, Streamlit |
-| **Web** | React, Next.js, FastAPI, Django, Tailwind CSS |
-| **Data stores and cloud** | PostgreSQL, MySQL, Supabase, AWS, Docker, Vercel |
+**Languages**<br>
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
 
-# 🚀 Selected Work:
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aryanpatel142006/insider-trading"><img src="images/insider.webp" alt="Insider trading study dashboard"></a>
-<h3><a href="https://github.com/aryanpatel142006/insider-trading">Insider Signal</a></h3>
-Do insider stock purchases predict returns? A PostgreSQL pipeline turns 5 million SEC transactions into an event study and
-tested ML models.<br><br>
-<sub>PostgreSQL · Python · LightGBM · <a href="https://insider-purchases.streamlit.app">live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/aryanpatel142006/shredsafe"><img src="images/shredsafe.webp" alt="ShredSafe review queue"></a>
-<h3><a href="https://github.com/aryanpatel142006/shredsafe">ShredSafe</a></h3>
-Deletes only the financial records the rules allow, and proves it with a tamper-evident audit log.<br><br>
-<sub>AWS · React · TypeScript · 247 tests · <a href="https://shredsafe.vercel.app">live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aryanpatel142006/VoiceLock"><img src="images/voicelock.webp" alt="VoiceLock listen screen"></a>
-<h3><a href="https://github.com/aryanpatel142006/VoiceLock">VoiceLock</a></h3>
-Live selective hearing for people who get overwhelmed in loud places: keep one voice, turn the room down.<br><br>
-<sub>PyTorch · FastAPI · PWA · HackRU Fall 2026</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/aryanpatel142006/jaldepth"><img src="images/jaldepth.webp" alt="JalDepth marking water, people and a bus on a flooded street"></a>
-<h3><a href="https://github.com/aryanpatel142006/jaldepth">JalDepth</a></h3>
-Estimates how deep a flooded street is from a single photo, using a water model fine-tuned on flood images.<br><br>
-<sub>YOLOv8 · OpenCV · Streamlit · Smart India Hackathon 2026</sub>
-</td>
-</tr>
-</table>
+**Data & ML**<br>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
 
-**Also worth a look**
+**Web**<br>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
-- [swarm-control](https://github.com/aryanpatel142006/swarm-control): runs a team of coding agents across several laptops from one Notion board
-- [VoxIQ](https://github.com/aryanpatel142006/CBSE-SCIENCE-EXHIBITION): an adaptive, accessible quiz you can answer by gesture or voice. National Award winner
-- [BitFlow](https://github.com/aryanpatel142006/BitFlow): flip four bits and see how a CPU reads, adds and displays them
+**Databases & Cloud**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 
-<sub>JalDepth image: annotated from "Bombay flooded street" on <a href="https://commons.wikimedia.org/wiki/File:Bombay_flooded_street.jpg">Wikimedia Commons</a>, CC BY 2.0.</sub>
-
-# 😎 Cool Stuff:
-### [Time Travel](https://github.com/aryanpatel142006/Time-Travel)
-Type a year and fall through a neon tunnel rendered live on your GPU. [**Launch it**](https://time-travel-zeta.vercel.app) (Chrome or Edge)
-
-<a href="https://time-travel-zeta.vercel.app"><img src="https://raw.githubusercontent.com/aryanpatel142006/Time-Travel/main/docs/images/preview.gif" width="70%" alt="Time Travel: a jump through the neon tunnel to 1985"></a>
+**Design**<br>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
+<img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe">
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aryanpatel142006&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=aryanpatel142006&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanpatel142006&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanpatel142006&theme=dark&hide_border=true" alt="GitHub contribution streak">
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aryanpatel142006&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote">
 
----
-[![](https://visitcount.itsvg.in/api?id=aryanpatel142006&icon=0&color=2)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
