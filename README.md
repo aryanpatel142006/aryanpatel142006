@@ -33,7 +33,7 @@
 
 <img src="images/tech-stack.svg" width="90%" alt="Python, Java, TypeScript, JavaScript, C, R, HTML, CSS, React, Next.js, Tailwind CSS, FastAPI, Django, PyTorch, scikit-learn, OpenCV, PostgreSQL, MySQL, Supabase, AWS, Docker and Vercel">
 
-<sub>Also pandas, NumPy, Streamlit, Canva and Adobe</sub>
+<sub>Also pandas, NumPy, Streamlit, Canva, Adobe and many more</sub>
 
 </div>
 
